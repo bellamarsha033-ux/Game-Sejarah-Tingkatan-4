@@ -1,0 +1,12 @@
+{
+  "name": "Sejarah Tingkatan 4 ",
+  "short_name": "Sejarah Tingkatan 4 ",
+  "id": "com.example.gamename",
+  "description": "Terokai sejarah bersama Ajim dan Miko melalui dua pengembaraan interaktif! \n\nJelajah peristiwa Perang Dunia Pertama melalui diari ajaib bersama Ajim dan hayati perjalanan rundingan kemerdekaan Tanah Melayu pada tahun 1956 bersama Miko. Kumpulkan petunjuk, selesaikan misi dan uji pengetahuan anda melalui pelbagai cabaran interaktif berdasarkan kandungan Sejarah Tingkatan 4.",
+  "orientation": "any",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
